@@ -13,14 +13,6 @@
 \begin{document}
 \maketitle
 
-\begin{english}
-\noindent\textbf{Effect of low-rank adaptation of ESM-2 on protein domain homology search}\
-Rodion Ya. Naumov\par\smallskip
-\noindent\textbf{Abstract.} We isolated the contribution of low-rank adaptation (LoRA) to protein domain retrieval by comparing two models trained with the same contrastive objective and projection head. We evaluated 643 queries from 288 CATH 4.3 S35 superfamilies held out from supervised training. Each query had at least one relevant domain in a gallery of 18,740 entries. We averaged the fraction of queries with a same-superfamily hit among the first five results equally across superfamilies. Hit@5 increased from 48.11\% for the original ESM-2 35M encoder to 56.77\% with a trained projection and 59.12\% with LoRA. The incremental gain was 2.35 percentage points (95\% paired bootstrap interval, 0.43 to 4.36). BLASTP achieved 71.93\%. In an exploratory analysis, interleaving BLASTP results with neural rankings yielded 79.44\% with the projection alone and 79.25\% with LoRA. Encoder adaptation improved neural retrieval, but the combined ranking showed no clear additional benefit from LoRA.
-
-\noindent\textbf{Keywords:} homology search, protein language models, contrastive learning, low-rank adaptation, rank fusion, CATH.
-\end{english}
-
 \section{Введение}
 
 При изучении белка с неизвестной функцией исследователь может обратиться к структурам его эволюционных родственников. Если время на просмотр ограничено, практическое значение имеет ранг первого подходящего домена. Например, если исследователь просматривает пять записей, родственный домен на шестой позиции останется незамеченным.
