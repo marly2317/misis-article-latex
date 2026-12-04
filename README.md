@@ -4,4 +4,8 @@
 
 Локальная сборка с Tectonic: `make article`. PDF сохраняется в `build/article.pdf`. В GitHub Actions рабочий процесс **Build** публикует файл как артефакт.
 
-[Версия на Хабре](https://habr.com/ru/sandbox/318468/)
+## Версии статьи
+
+- [Исходный PDF с оригинальной вёрсткой](original/Naumov_ESM2.pdf)
+- [Рукопись по шаблону МИСиС](article.tex) и её PDF в GitHub Actions
+- [Версия на Хабре](https://habr.com/ru/sandbox/318468/)
