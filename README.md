@@ -6,6 +6,8 @@
 
 ## Версии статьи
 
+- [Исправленная статья по шаблону МИСИС, PDF](article.pdf)
+
 - [Исходный PDF с оригинальной вёрсткой](original/Naumov_ESM2.pdf)
 - [Рукопись по шаблону МИСиС](article.tex) и её PDF в GitHub Actions
 - [Версия на Хабре](https://habr.com/ru/sandbox/318468/)
